@@ -1,0 +1,8 @@
+{
+    "python.analysis.extraPaths": [
+        "src/esp32_py/libs"
+    ],
+    "python.autoComplete.extraPaths": [
+        "src/esp32_py/libs"
+    ]
+}
