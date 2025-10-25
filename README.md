@@ -11,7 +11,7 @@
     - Create `main()` within your app, placed in `apps` folder.
 - save work
 - run upload script (F5)
-- `premote`*
+- `mpremote`*
 - *`import apps.<app_name> as app`
 - *`import app.main()`
 
